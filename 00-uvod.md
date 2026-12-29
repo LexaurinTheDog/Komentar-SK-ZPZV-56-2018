@@ -45,7 +45,7 @@ Spolu 53 jednotiek. Pri každej jednotke je uvedené doslovné znenie, poznámky
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je bez skracovania a elíps. Výklad vychádza výlučne zo samotného textu zákona, jeho vnútorných súvislostí a poznámok pod čiarou; pri jeho tvorbe neboli použité komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie** komentára. Iné právne predpisy (najmä nariadenia Európskej únie, nariadenia vlády ako technické predpisy z oblasti posudzovania zhody a zákony upravujúce jednotlivé orgány dohľadu) sú spomínané len v rozsahu, v akom na ne odkazuje samotný zákon alebo poznámky pod čiarou; ich obsah nie je predmetom komentára. Príklady vo výklade sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je bez skracovania a elíps. Výklad vychádza výlučne zo samotného textu zákona, jeho vnútorných súvislostí a poznámok pod čiarou; pri jeho tvorbe neboli použité komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Iné právne predpisy (najmä nariadenia Európskej únie, nariadenia vlády ako technické predpisy z oblasti posudzovania zhody a zákony upravujúce jednotlivé orgány dohľadu) sú spomínané len v rozsahu, v akom na ne odkazuje samotný zákon alebo poznámky pod čiarou; ich obsah nie je predmetom komentára. Príklady vo výklade sú fiktívne.
 
 ## Licencia a výhrada
 

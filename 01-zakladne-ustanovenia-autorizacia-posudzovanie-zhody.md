@@ -478,6 +478,14 @@ Pri vzťahu k § 9 treba pamätať, že distribútor sa môže dostať do postav
 
 Príklad: Predajňa elektroniky prevezme zásielku spotrebičov bez návodu v slovenskom jazyku. Nesmie ich sprístupniť (ods. 1 písm. b v spojení s § 5 ods. 1 písm. l), kým výrobca alebo dovozca nedodá návod.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Asan/4/2021](https://obcan.justice.sk/content/public/item/af95364b-2cd2-46cc-b5c6-c0d4b567846d) — 26. 1. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Asan-4-2021.md)
+  > „Označenie CE poskytuje informáciu, že výrobca u toho-ktorého výrobku posúdil zhodu a prebral zodpovednosť za zhodu výrobku so všetkými uplatniteľnými požiadavkami ustanovenými v relevantných harmonizačných právnych predpisoch Únie, v ktorých sa ustanovuje pripojenie tohto označenia. Umiestnenie označenia CE na výrobok znamená, že výrobca potvrdzuje svoju zodpovednosť za to, že výrobok spĺňa platné požiadavky stanovené v právnych predpisoch na posúdenie zhody.“
+  >
+  > „Označenie CE, ktorým sa preukazuje zhoda výrobku, je viditeľným výsledkom celého procesu posudzovania zhody v širokom zmysle.“
+  *Poznámka:* Pasáž nasleduje po citácii § 8 ods. 1 písm. b) v náväznosti na povinnosť výrobcu podľa § 5 ods. 1 písm. e); rozhodnutie sa týka znenia účinného do 15. júla 2021.
+
 ### § 9 — Rozšírenie povinností výrobcu na dovozcu alebo na distribútora
 
 **Znenie predpisu:**
